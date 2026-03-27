@@ -1,0 +1,17 @@
+# Build artifacts
+*.o
+mkfs
+ls
+touch
+mount
+info
+sd.img
+
+src/*.o
+examples/*.o
+
+blocks
+# Editor files
+*~
+*.swp
+.DS_Store
